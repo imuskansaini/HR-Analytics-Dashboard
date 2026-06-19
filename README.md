@@ -19,7 +19,7 @@ This project presents an interactive HR Analytics Dashboard built using Power BI
 - Attrition by Overtime
 - Attrition by Education Field
 - Attrition by Business Travel
-- Interactive Slicers (Department, Gender, Education Field, Job Role)
+- Interactive Slicers 
 
 ---
 
